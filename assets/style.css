@@ -39,7 +39,8 @@ td{
 
 /* CSS */
 .signupButton {
-background-color: blue;
+background-color: #008CBA;
+//background-color: gray;
 border: 1px solid transparent;
 border-radius: 3px;
 box-shadow: rgba(255, 255, 255, .4) 0 1px 0 0 inset;
@@ -152,3 +153,6 @@ img.menuIcon {
   width: 32px;
   height: 32px;
 }
+.box { float: bottom; width: 100%; }
+//iframe { width: 100%; height: 500px; box-sizing: border-box; }
+
